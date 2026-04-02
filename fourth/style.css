@@ -1,0 +1,33 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+
+.transition-btn {
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: blue; 
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    
+    transition: background-color 0.4s ease, transform 0.4s ease;
+}
+
+
+.transition-btn:hover {
+    background-color: red; 
+    transform: scale(1.1); 
+}
+
+.transition-btn:active {
+    transform: scale(0.95);
+}
